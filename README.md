@@ -1,9 +1,9 @@
 # Jm_arti-portfolio
 # Hi, I'm Jose Miguel Artiles 👋
 
-**Data Scientist and Economist (Universidad de Murcia)** with a **Master's in Data Science for Business** (ENAE Business School) and a vocational **Administration and Finance** (Advanced Vocational Training degree, Spain). I focus on turning data into clear insights and decisions, combining quantitative analysis with business, financial and administrative experience. Skilled in R, SQL, Power BI and Python (using libraries such as Pandas, NumPy, Streamlit and others for data analysis and modelling). Currently completing a **Master's in Digital & Analytical Marketing.**
+**Data Scientist, Economist** (Universidad de Murcia) and **Vocational Training Instructor** (certified in Spain for Official Vocational Training – Grades A, B & C). With a **Master's in Data Science for Business** (ENAE Business School) and an Advanced Vocational Training degree in **Administration & Finance**, I turn data into clear insights and teach professionals how to apply Big Data, analytics, and business tools in real-world scenarios. Skilled in R, SQL, Power BI, and Python (Pandas, NumPy, Streamlit). Currently completing a **Master's in Digital & Analytical Marketing**.
 
-**Científico de datos** y  **Economista** (por la Universidad de Murcia), con un **Máster en Data Science for Business** (ENAE Business School) y el título de **Técnico Superior en Administración y Finanzas (Ciclo Formativo de Grado Superior)**. Me centro en transformar los datos en información clara y decisiones fundamentadas, combinando análisis cuantitativo con experiencia de negocio, financiera y administrativa. Manejo R, SQL, Power BI y Python (utilizando librerías como Pandas, NumPy, Streamlit y otras para análisis y modelización de datos). Actualmente finalizando un **Máster en Marketing digital y analítico** (por la UMU), con la finalidad de obtener más conocimiento de negocio (en especial en el ámbito de marketing).
+**Científico de datos, Economista** (por la Universidad de Murcia) y **Docente en Formación para el Empleo** (Habilitación para la docencia en Grados A, B y C del Sistema de FP). Con un **Máster en Data Science for Business** (ENAE Business School) y **Técnico Superior en Administración y Finanzas**, combino el análisis cuantitativo y la experiencia de negocio con la impartición de formación técnica en Big Data, analítica y gestión. Manejo R, SQL, Power BI y Python (Pandas, NumPy, Streamlit). Actualmente finalizando el **Máster en Marketing Digital y Analítico (UMU)**.
 
 ## 🛠️ Skills / Habilidades
 
@@ -13,6 +13,7 @@
 - BI & Reporting: cuadros de mando en Power BI, KPIs, informes ejecutivos  
 - Web & Apps: dashboards y aplicaciones de datos con Streamlit
 - Domain / Dominio: economía, finanzas, marketing digital y analítico, administración y procesos de negocio. Experiencia con agentes de IA.
+- **Teaching & Training / Docencia y Formación:** Diseño curricular, impartición de cursos de Big Data, analítica de datos, BI y gestión empresarial (Formación para el Empleo / FP).
 
 ## 📊 Selected Projects / Proyectos destacados
 
