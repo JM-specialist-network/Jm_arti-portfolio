@@ -15,6 +15,19 @@
 - Domain / Dominio: economía, finanzas, marketing digital y analítico, administración y procesos de negocio. Experiencia con agentes de IA.
 - **Teaching & Training / Docencia y Formación:** Diseño curricular, impartición de cursos de Big Data, analítica de datos, BI y gestión empresarial (Formación para el Empleo / FP).
 
+
+
+## 🎓 Teaching & Training / Docencia y Formación
+
+I design and deliver practical vocational training courses focused on applying Data Analytics, Big Data, and Machine Learning to real business scenarios. / Diseño e imparto acciones formativas en **Formación para el Empleo** (como la especialidad **IFCT0022** y otras áreas de datos y gestión), con un enfoque 100 % práctico.
+
+- **Analítica de Datos y Programación (R / Python):** Talleres prácticos de clustering, análisis de sentimientos, ETL y visualización.
+- **Machine Learning aplicado:** Explicación visual y práctica de algoritmos supervisados y de detección de anomalías (Árboles de Decisión, Random Forest, Isolation Forest).
+- **Business Intelligence & Gestión:** Modelado de datos en Power BI, KPIs y automatización de procesos empresariales.
+
+👉 **[Ver repositorio de docencia (capturas de sesiones, diapositivas y talleres prácticos)](https://github.com/JM-specialist-network/teaching-data-analytics)**
+
+---
 ## 📊 Selected Projects / Proyectos destacados
 
 | Type / Tipo | Project / Proyecto | Tech stack | Link |
