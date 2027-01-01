@@ -29,13 +29,13 @@
 
 | Type / Tipo | Project / Proyecto | Tech stack | Link |
 |------------|--------------------|-----------|------|
-| R          | R Analytics & Time Series | R, tidyverse, time series, econometrics, macroeconomics | [Enlace](https://github.com/JM-specialist-network/r-finland-economy-quarto/)|
-| R          | Movie Recommender System (Content-Based with TF-IDF) | R, tm, TF-IDF, cosine similarity, text mining, recommender systems | [Enlace](https://github.com/JM-specialist-network/r-movie-recommender-tfidf) |
-| Power BI   | SuperStore Sales & Returns Dashboard | Power BI, DAX, data modelling, maps, sales & returns analytics | [Enlace](https://github.com/JM-specialist-network/powerbi-superstore) ||
-| Power BI   | Marketing Analytics – Curso Datahack | Power BI, DAX, data modelling, dashboards | [Enlace](https://github.com/JM-specialist-network/powerbi-datahack-project/) |
-| Dialogflow | Restaurant Booking Bot | Dialogflow ES, intents, entities, simple booking flow | [Enlace](https://github.com/JM-specialist-network/dialogflow-restaurant-booking-bot) |
-| Python     | Spatial Analytics – Madrid Tourism (Sample) | Python, GeoPandas, Folium, spatial joins, choropleth maps, GIS | [Enlace](https://github.com/JM-specialist-network/python-gis-madrid-tourism) |
-| Odoo Financial KPI ETL | Extracción de facturas de Odoo (XML-RPC) a Pandas para cálculo de KPIs financieros y reporte automático en Excel/MD. | `Python` `Odoo` `Pandas` | [Ver Repo](https://github.com/JM-specialist-network/odoo-financial-kpi-etl) |
+| R          | R Analytics & Time Series | `R` `tidyverse`, time series, econometrics, macroeconomics | [Enlace](https://github.com/JM-specialist-network/r-finland-economy-quarto/)|
+| R          | Movie Recommender System (Content-Based with TF-IDF) | `R`, tm, TF-IDF, cosine similarity, text mining, recommender systems | [Enlace](https://github.com/JM-specialist-network/r-movie-recommender-tfidf) |
+| Power BI   | SuperStore Sales & Returns Dashboard | `Power BI` `DAX`, data modelling, maps, sales & returns analytics | [Enlace](https://github.com/JM-specialist-network/powerbi-superstore) ||
+| Power BI   | Marketing Analytics – Curso Datahack | `Power BI` `DAX`, data modelling, dashboards | [Enlace](https://github.com/JM-specialist-network/powerbi-datahack-project/) |
+| Dialogflow | Restaurant Booking Bot | `Dialogflow ES`, intents, entities, simple booking flow | [Enlace](https://github.com/JM-specialist-network/dialogflow-restaurant-booking-bot) |
+| Python     | Spatial Analytics – Madrid Tourism (Sample) | `Python` `GeoPandas` `Folium` spatial joins, choropleth maps, GIS | [Enlace](https://github.com/JM-specialist-network/python-gis-madrid-tourism) |
+| Odoo Financial KPI ETL | Extracción de facturas de Odoo (XML-RPC) a Pandas para cálculo de KPIs financieros y reporte automático en Excel/MD. | `Python` `Odoo` `Pandas` | [Enlace](https://github.com/JM-specialist-network/odoo-financial-kpi-etl) |
 
 
 ## 📫 Contact
