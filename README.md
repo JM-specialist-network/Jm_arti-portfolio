@@ -9,10 +9,10 @@
 
 - Programming / Lenguajes: Python, R, SQL  
 - Python stack: Pandas, NumPy, scikit-learn, Streamlit (data apps), visualización básica  
-- Data: limpieza de datos, EDA, visualización, reporting  
+- Data: pipelines ETL, limpieza de datos, EDA, visualización, reporting, RAG 
 - BI & Reporting: cuadros de mando en Power BI, KPIs, informes ejecutivos  
-- Web & Apps: dashboards y aplicaciones de datos con Streamlit  
-- Domain / Dominio: economía, finanzas, administración y procesos de negocio. Experiencia con agentes de IA por el proyecto de mi TFM.
+- Web & Apps: dashboards y aplicaciones de datos con Streamlit
+- Domain / Dominio: economía, finanzas, marketing digital y analítico, administración y procesos de negocio. Experiencia con agentes de IA.
 
 ## 📊 Selected Projects / Proyectos destacados
 
@@ -22,6 +22,7 @@
 | Python     | Undergraduate Thesis (TFG) – Data Analysis Project | Python, data analysis, visualization | [Enlace](https://github.com/JM-specialist-network/TFG-Concentracion-Bancaria-Espana) |
 | Python     | Santander Banking EDA | Python, Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, statistical analysis | [Enlace](https://github.com/JM-specialist-network/python-santander-eda) |
 | Python     | Deep Learning: Housing Price Prediction | Python, TensorFlow, Keras, neural networks, L1/L2/Dropout regularization, RMSE | [Enlace](https://github.com/JM-specialist-network/python-deep-learning-housing-prices) |
+| Python | People Analytics ETL & RAG for SMEs (NotebookLM) | Python, Pandas, pypdf, extract-msg, ETL, RAG, NotebookLM | [Enlace](https://github.com/JM-specialist-network/people-analytics-etl-notebooklm) |
 
 
 ## 📁 Projects Overview / Resumen de proyectos
